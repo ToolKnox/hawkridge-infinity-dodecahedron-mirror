@@ -149,6 +149,8 @@ Work in a clean, dust-free room and wipe each panel before it goes in.
 
 ## Bill of Material and build guide (PDF)
 
+- **Bill of Material (web page):** [open in the browser](https://toolknox.github.io/hawkridge-infinity-dodecahedron-mirror/bill-of-material.html) - click straight through to each part.
+- More Hawkridge builds: [browse every project with its parts list](https://toolknox.github.io/?utm_source=github&utm_medium=readme&utm_campaign=infinity-dodecahedron-mirror)
 - [Bill of Material (PDF)](docs/Infinity%20Mirror%20Dodecahedron%20with%20510%20Addressable%20LEDs%20-%20Bill%20of%20Material.pdf) - every part to buy, with shop links.
 - [Build Guide (PDF)](docs/Infinity%20Mirror%20Dodecahedron%20with%20510%20Addressable%20LEDs%20-%20Build%20Guide.pdf)
 
