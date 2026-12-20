@@ -1,0 +1,5 @@
+Instructables licence field: Attribution-NonCommercial-ShareAlike (by-nc-sa) - https://creativecommons.org/licenses/by-nc-sa/4.0/
+Article: https://www.instructables.com/Infinity-Dodecahedron-Mirror/ by MarcoGhelfino.
+Covers the article text, the attached STL, TXT and INO files and the author photos.
+Hawkridge's modified sketch in firmware/Infinity_Mirror_Dodecahedron/ is shared under the same licence.
+Full legal code: https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.txt
